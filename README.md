@@ -51,6 +51,6 @@
 
 ###
 
-<h2 align="center">👨‍💻 All of my projects are available here<br>Portfolio Link :- https://arundev.netlify.app</h2>
+<h2 align="center">👨‍💻 All of my projects are available here<br>Portfolio Link :- https://arundex.vercel.app/</h2>
 
 ###

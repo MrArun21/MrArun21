@@ -54,8 +54,6 @@ I enjoy working across the entire development lifecycle — from designing user 
 
 ### 🌐 Connect With Me
 
-### 🌐 Connect With Me
-
 <p align="center">
   <a href="https://www.linkedin.com/in/arunyadav011/">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
@@ -77,6 +75,6 @@ I enjoy working across the entire development lifecycle — from designing user 
   &nbsp;•&nbsp;
   <a href="https://arundex.vercel.app/">Portfolio</a>
 </p>
----
 
+---
 💡 Always interested in building engaging products, exploring new technologies, and solving challenging engineering problems.

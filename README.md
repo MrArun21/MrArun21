@@ -54,8 +54,29 @@ I enjoy working across the entire development lifecycle — from designing user 
 
 ### 🌐 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/arunyadav011/](https://www.linkedin.com/in/arunyadav011/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/MrArun21](https://github.com/MrArun21)" target="\_blank">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://arundex.vercel.app/](https://arundex.vercel.app/)" target="\_blank">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=vercel)" alt="Portfolio" />   \</a> \</p>
+### 🌐 Connect With Me
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/arunyadav011/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/MrArun21">
+    <img src="https://skillicons.dev/icons?i=github" width="40" alt="GitHub" />
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://arundex.vercel.app/">
+    <img src="https://cdn.simpleicons.org/vercel/white" width="40" alt="Portfolio" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/arunyadav011/">LinkedIn</a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/MrArun21">GitHub</a>
+  &nbsp;•&nbsp;
+  <a href="https://arundex.vercel.app/">Portfolio</a>
+</p>
 ---
 
 💡 Always interested in building engaging products, exploring new technologies, and solving challenging engineering problems.
